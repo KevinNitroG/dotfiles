@@ -11,7 +11,20 @@ else
   echo 'skills cli found; proceeding with agent skills install'
 fi
 
+LOCK="${XDG_STATE_HOME:+$XDG_STATE_HOME/skills/.skill-lock.json}"
+LOCK="${LOCK:-$HOME/.agents/.skill-lock.json}"
+
 failed=0
+declare -a to_update=()
+
+in_lock() {
+  [ -f "$LOCK" ] || return 1
+  if command -v jq >/dev/null 2>&1; then
+    jq -e --arg n "$1" '.skills[$n] != null' "$LOCK" >/dev/null 2>&1
+  else
+    grep -q "\"$1\"" "$LOCK"
+  fi
+}
 
 add_skill() {
   local source="$1" name="$2"
@@ -31,10 +44,21 @@ add_skill() {
 }
 
 {{ range .skills.skillsCli -}}
-if [ ! -d "{{ .source }}" ]; then
-  add_skill {{ .source | quote }} {{ index . "name" | default "" | quote }}{{ range (index . "agents" | default $.skills.agents) }} {{ . | quote }}{{ end }}
+if [ -n {{ index . "name" | default "" | quote }} ]; then
+  if in_lock {{ index . "name" | quote }}; then
+    to_update+=({{ index . "name" | quote }})
+  else
+    add_skill {{ .source | quote }} {{ index . "name" | default "" | quote }}{{ range (index . "agents" | default $.skills.agents) }} {{ . | quote }}{{ end }}
+  fi
+else
+  add_skill {{ .source | quote }} ''{{ range (index . "agents" | default $.skills.agents) }} {{ . | quote }}{{ end }}
 fi
 {{ end }}
+if [ "${#to_update[@]}" -gt 0 ]; then
+  echo "UPDATING SKILLS: ${to_update[*]}..."
+  skills update -g -y "${to_update[@]}" || failed=1
+fi
+
 if [ "$failed" -ne 0 ]; then
   echo
   echo 'Some skills failed to install'

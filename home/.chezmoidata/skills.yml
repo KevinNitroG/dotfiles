@@ -27,3 +27,7 @@ skills:
       name: caveman-compress
     - source: mattpocock/skills
       name: grilling
+    - source: dietrichgebert/ponytail
+      name: ponytail
+    - source: dietrichgebert/ponytail
+      name: ponytail-review
