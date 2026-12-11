@@ -61,7 +61,7 @@
         "command": [
           "mise",
           "exec",
-          "npm:chrome-devtools-mcp@latest",
+          "npm:chrome-devtools-mcp",
           "--",
           "chrome-devtools-mcp",
           "--no-usage-statistics",
@@ -77,7 +77,7 @@
         "command": [
           "mise",
           "exec",
-          "npm:chrome-devtools-mcp@latest",
+          "npm:chrome-devtools-mcp",
           "--",
           "chrome-devtools-mcp",
           "--no-usage-statistics",
@@ -102,7 +102,7 @@
         "command": [
           "mise",
           "exec",
-          "npm:@modelcontextprotocol/server-memory@latest",
+          "npm:@modelcontextprotocol/server-memory",
           "--",
           "server-memory",
         ],
@@ -113,7 +113,7 @@
         "command": [
           "mise",
           "exec",
-          "npm:@playwright/mcp@latest",
+          "npm:@playwright/mcp",
           "--",
           "playwright-mcp",
           "--config",
@@ -130,7 +130,7 @@
       //   "command": [
       //     "mise",
       //     "exec",
-      //     "npm:@modelcontextprotocol/server-puppeteer@latest",
+      //     "npm:@modelcontextprotocol/server-puppeteer",
       //     "--",
       //     "server-puppeteer",
       //   ],
@@ -141,7 +141,7 @@
       //   "command": [
       //     "mise",
       //     "exec",
-      //     "npm:@modelcontextprotocol/server-sequential-thinking@latest",
+      //     "npm:@modelcontextprotocol/server-sequential-thinking",
       //     "--",
       //     "server-sequential-thinking",
       //   ],
@@ -152,7 +152,7 @@
       //   "command": [
       //     "mise",
       //     "exec",
-      //     "npm:tavily-mcp@latest",
+      //     "npm:tavily-mcp",
       //     "--",
       //     "tavily-mcp",
       //   ],
@@ -166,7 +166,7 @@
       //   "command": [
       //     "mise",
       //     "exec",
-      //     "pipx:mcp-server-time@latest",
+      //     "pipx:mcp-server-time",
       //     "--",
       //     "mcp-server-time",
       //     "--local-timezone=Asia/Ho_Chi_Minh",
@@ -178,7 +178,7 @@
       //   "command": [
       //     "mise",
       //     "exec",
-      //     "npm:figma-developer-mcp@latest",
+      //     "npm:figma-developer-mcp",
       //     "--",
       //     "figma-developer-mcp",
       //     "--stdio",
@@ -190,7 +190,7 @@
       // },
       // "shadcn": {
       //   "type": "local",
-      //   "command": ["mise", "exec", "npm:shadcn@latest", "--", "shadcn", "mcp"],
+      //   "command": ["mise", "exec", "npm:shadcn", "--", "shadcn", "mcp"],
       //   "disabled": true,
       // },
       // "ddg-search": {
@@ -198,7 +198,7 @@
       //   "command": [
       //     "mise",
       //     "exec",
-      //     "pipx:duckduckgo-mcp-server@latest",
+      //     "pipx:duckduckgo-mcp-server",
       //     "--",
       //     "duckduckgo-mcp-server",
       //   ],
@@ -209,7 +209,7 @@
       //   "command": [
       //     "mise",
       //     "exec",
-      //     "npm:@brave/brave-search-mcp-server@latest",
+      //     "npm:@brave/brave-search-mcp-server",
       //     "--",
       //     "brave-search-mcp-server",
       //   ],
@@ -223,7 +223,7 @@
       //   "command": [
       //     "mise",
       //     "exec",
-      //     "npm:mcp-fetch-server@latest",
+      //     "npm:mcp-fetch-server",
       //     "--",
       //     "mcp-fetch-server",
       //   ],
@@ -234,7 +234,7 @@
       //   "command": [
       //     "mise",
       //     "exec",
-      //     "npm:@modelcontextprotocol/server-filesystem@latest",
+      //     "npm:@modelcontextprotocol/server-filesystem",
       //     "--",
       //     "mcp-server-filesystem",
       //     "~/",
@@ -254,7 +254,7 @@
       //   "command": [
       //     "mise",
       //     "exec",
-      //     "pipx:mcp-google-sheets@latest",
+      //     "pipx:mcp-google-sheets",
       //     "--",
       //     "mcp-google-sheets",
       //   ],
@@ -269,7 +269,7 @@
       //   "command": [
       //     "mise",
       //     "exec",
-      //     "npm:mcp-server-kubernetes@latest",
+      //     "npm:mcp-server-kubernetes",
       //     "--",
       //     "mcp-server-kubernetes",
       //   ],
