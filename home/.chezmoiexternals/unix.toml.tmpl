@@ -23,6 +23,10 @@ include = ["kitty-main/themes/*{{ .catppuccinFlavor }}.conf"]
 [".config/ghostty/themes/catppuccin.conf"]
 type = "file"
 url = "https://raw.githubusercontent.com/catppuccin/ghostty/refs/heads/main/themes/catppuccin-{{ .catppuccinFlavor }}.conf"
+
+[".config/ghostty/shader/sahaj-b-cursor_warp.glsl"]
+type = "file"
+url = "https://raw.githubusercontent.com/sahaj-b/cursor-shaders/refs/heads/main/ghostty/cursor_warp.glsl"
 {{ end }}
 
 {{ if and .isPersonal .isGui }}
