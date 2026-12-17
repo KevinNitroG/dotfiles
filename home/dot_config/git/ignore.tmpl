@@ -8,7 +8,7 @@ tag
 # Created by https://www.toptal.com/developers/gitignore/api/macos,windows,linux
 # Edit at https://www.toptal.com/developers/gitignore?templates=macos,windows,linux
 
-{{ if eq .chezmoi.os "linux" }}
+{{- if eq .chezmoi.os "linux" }}
 
 ### Linux ###
 *~
@@ -25,9 +25,9 @@ tag
 # .nfs files are created when an open file is removed but is still being accessed
 .nfs*
 
-{{ end }}
+{{- end }}
 
-{{ if eq .osId "darwin" }}
+{{- if eq .osId "darwin" }}
 
 ### macOS ###
 # General
@@ -62,9 +62,9 @@ Temporary Items
 # iCloud generated files
 *.icloud
 
-{{ end }}
+{{- end }}
 
-{{ if eq .osId "windows" }}
+{{- if eq .osId "windows" }}
 
 ### Windows ###
 # Windows thumbnail cache files
@@ -92,8 +92,9 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 
-{{ end }}
+{{- end }}
 
 # End of https://www.toptal.com/developers/gitignore/api/macos,windows,linux
 
 **/.claude/settings.local.json
+tmp/
