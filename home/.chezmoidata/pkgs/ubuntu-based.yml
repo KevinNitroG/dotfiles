@@ -157,7 +157,7 @@ pkgs:
         - code # code-insiders
 
         # Terminals
-        - alacritty
+        # - alacritty
         - kitty
 
         # Fonts

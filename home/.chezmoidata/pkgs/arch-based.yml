@@ -146,8 +146,8 @@ pkgs:
       gui:
         # Terminals
         # - alacritty
-        # - kitty
-        - ghostty
+        - kitty
+        # - ghostty
 
         # Editors / IDE
         - visual-studio-code-bin

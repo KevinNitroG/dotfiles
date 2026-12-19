@@ -16,7 +16,7 @@ end
 
 hl.env("QT_AUTO_SCREEN_SCALE_FACTOR", "1.25")
 hl.env("GDK_SCALE", "1.25")
-hl.env("TERMINAL", "alacritty")
+hl.env("TERMINAL", "kitty")
 
 hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1.25 })
 hl.monitor({ output = "HDMI-A-1", mode = "preferred", position = "auto", scale = 1.333, mirror = "eDP-1" })
@@ -145,7 +145,7 @@ hl.window_rule({
 
 hl.window_rule({
 	name = "terminal-opacity",
-	match = { class = "^(Alacritty|kitty)$" },
+	match = { class = "^(Alacritty|kitty|ghostty)$" },
 	opacity = "1 override 1 override 1",
 })
 
@@ -202,7 +202,7 @@ hl.window_rule({
 	rounding = 0,
 })
 
-hl.bind("SUPER + Return", hl.dsp.exec_cmd("alacritty"))
+hl.bind("SUPER + Return", hl.dsp.exec_cmd("kitty"))
 
 hl.bind("SUPER + T", hl.dsp.exec_cmd("kitty"))
 
