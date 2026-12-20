@@ -11,6 +11,16 @@ on   = [ "c", "a" ]
 run  = "plugin compress"
 desc = "Archive selected files"
 
+[[mgr.prepend_keymap]]
+on   = [ "c", "t" ]
+run  = "plugin copy-file-contents -- plain"
+desc = "Copy file contents"
+
+[[mgr.prepend_keymap]]
+on   = [ "c", "T" ]
+run  = "plugin copy-file-contents -- multi"
+desc = "Copy file contents with filenames and code fences"
+
 # relative-motions
 [[mgr.prepend_keymap]]
 on =  ["M"] 
