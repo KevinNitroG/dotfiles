@@ -25,12 +25,19 @@
   },
   "prompt": {
     "paste": "compact",
-    "image_preview": true
+    "image_preview": true,
+    "editor": true
   },
   "attention": {
     "enabled": true,
-    "volume": 1,
+    "volume": 0.5000000000000001,
     "notifications": true,
     "sound": true
+  },
+  "scroll": {
+    "acceleration": true
+  },
+  "terminal": {
+    "copy": "manual"
   }
 }

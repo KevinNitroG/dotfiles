@@ -1,0 +1,8 @@
+[".config/opencode/plugins/rtk.ts"]
+type = "file"
+url = "https://raw.githubusercontent.com/rtk-ai/rtk/refs/heads/develop/hooks/opencode/rtk.ts"
+
+
+[".config/opencode/plugins/tmux-agent-sidebar.js"]
+type = "file"
+url = "https://raw.githubusercontent.com/hiroppy/tmux-agent-sidebar/refs/heads/main/.opencode/plugins/tmux-agent-sidebar.js"
