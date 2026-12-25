@@ -6,10 +6,6 @@
   "update": "disable",
   "default_agent": "build",
   "agents": {
-    "compaction": {
-      "model": "openai/gpt-6-luna",
-      // "model": "opencode/deepseek-v4.1-flash-free"
-    },
     "build": {
       "model": "openai/gpt-6.1-terra",
       // "model": "opencode/mimo-v2.6-flash-free"
@@ -19,22 +15,30 @@
       // "model": "opencode/mimo-v2.6-flash-free"
     },
     "general": {
-      "model": "openai/gpt-6.1-terra",
-      // "model": "opencode/mimo-v2.6-flash-free"
+      "model": "opencode-go/deepseek-v4.1-flash",
+      // "model": "openai/gpt-6.1-terra",
+      // "model": "opencode/deepseek-v4.1-flash-free",
+      // "model": "opencode/hy4-flash-free",
     },
     "explore": {
-      "model": "openai/gpt-6-luna",
-      // "model": "opencode/deepseek-v4.1-flash-free"
+      "model": "opencode-go/deepseek-v4.1-flash",
+      // "model": "opencode/hy4-flash-free",
+      // "model": "openai/gpt-6-luna",
+      // "model": "opencode/deepseek-v4.1-flash-free",
     },
     "title": {
-      "model": "openai/gpt-5.6-luna",
-      // "model": "opencode/deepseek-v4.1-flash-free"
+      "model": "opencode/deepseek-v4.1-flash-free",
+      // "model": "opencode/hy4-flash-free",
+      // "model": "openai/gpt-5.6-luna",
+      // "model": "opencode-go/deepseek-v4.1-flash",
+      // "model": "opencode/subq-savant-1.4-free",
     },
   },
   "plugins": [
     "@wakatime/opencode-wakatime",
     "@tarquinen/opencode-dcp@latest",
     "@slkiser/opencode-quota",
+    "oh-my-opencode-slim",
   ],
   "websearch": {
     "provider": "exa",

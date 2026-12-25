@@ -14,9 +14,10 @@
     "thinking": "show",
     "grouping": "auto",
     "image_preview": true,
-    "permissions": "prompt",
+    "permissions": "autoaccept",
     "markdown": "rendered",
-    "verbosity": "high"
+    "verbosity": "high",
+    "tps": true
   },
   "animations": true,
   "tabs": {
