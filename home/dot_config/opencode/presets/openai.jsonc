@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "openai/gpt-6.1-terra",
+  "agents": {
+    "build": { "model": "openai/gpt-6.1-terra" },
+    "plan": { "model": "openai/gpt-6.2-sol" },
+    "general": { "model": "openai/gpt-6.1-terra" },
+    "explore": { "model": "opencode-go/glm-5.3-flash" },
+  },
+}

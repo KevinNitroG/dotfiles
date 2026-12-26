@@ -4,7 +4,9 @@
 {
   "version": 6,
   "system": {
-    "oldCommands": false
+    "oldCommands": false,
+    "settingsMenu": "new",
+    "telemetry": false
   },
   "statusLine": {
     "home": true,
@@ -29,5 +31,13 @@
     "seconds": 5,
     "afterReply": "off",
     "afterCompaction": false
+  },
+  "sidebar": {
+    "hidden": [
+      "copilot"
+    ]
+  },
+  "layout": {
+    "providerGap": 0
   }
 }

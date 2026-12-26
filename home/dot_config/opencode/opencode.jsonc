@@ -1,21 +1,22 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "shell": "zsh",
-  "model": "openai/gpt-6.1-terra",
+  "model": "opencode-go/glm-5.3-flash",
   // "model": "opencode/deepseek-v4.1-flash-free"
   "update": "disable",
   "default_agent": "build",
   "agents": {
     "build": {
-      "model": "openai/gpt-6.1-terra",
+      "model": "opencode-go/glm-5.3-flash",
       // "model": "opencode/mimo-v2.6-flash-free"
     },
     "plan": {
-      "model": "openai/gpt-6.1-terra",
+      "model": "opencode-go/glm-5.3-flash",
       // "model": "opencode/mimo-v2.6-flash-free"
     },
     "general": {
-      "model": "opencode-go/deepseek-v4.1-flash",
+      "model": "opencode-go/glm-5.3-flash",
+      // "model": "opencode-go/deepseek-v4.1-flash",
       // "model": "openai/gpt-6.1-terra",
       // "model": "opencode/deepseek-v4.1-flash-free",
       // "model": "opencode/hy4-flash-free",
@@ -38,7 +39,6 @@
     "@wakatime/opencode-wakatime",
     "@tarquinen/opencode-dcp@latest",
     "@slkiser/opencode-quota",
-    "oh-my-opencode-slim",
   ],
   "websearch": {
     "provider": "exa",

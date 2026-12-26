@@ -74,7 +74,22 @@ alias ta='tmux has-session &>/dev/null && tmux attach || tmux new-session'
 alias tks='tmux kill-server'
 alias tll='tmuxinator local'
 
-alias oc='opencode'
+oc() {
+  local p=$(<"${XDG_STATE_HOME:-$HOME/.local/state}/opencode/preset" 2>/dev/null)
+  if [[ -n "$p" && -f "$HOME/.config/opencode/presets/$p.jsonc" ]]; then
+    OPENCODE_CONFIG=~/.config/opencode/presets/$p.jsonc opencode "$@"
+  else
+    opencode "$@"
+  fi
+}
+ocp() {
+  local p
+  p=$(command ls "$HOME/.config/opencode/presets" 2>/dev/null | sed 's/\.jsonc$//' | fzf) || return
+  [[ -n "$p" ]] || return
+  mkdir -p "${XDG_STATE_HOME:-$HOME/.local/state}/opencode"
+  echo "$p" > "${XDG_STATE_HOME:-$HOME/.local/state}/opencode/preset"
+  OPENCODE_CONFIG=~/.config/opencode/presets/$p.jsonc opencode "$@"
+}
 
 # Yazi: cd to the directory yazi exited in
 yzcd() {

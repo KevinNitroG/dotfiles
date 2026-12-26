@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "agents": {
+    "build": { "model": "opencode/deepseek-v4.1-flash-free" },
+    "plan": { "model": "opencode/deepseek-v4.1-flash-free" },
+    "general": { "model": "opencode/deepseek-v4.1-flash-free" },
+    "explore": { "model": "opencode/deepseek-v4.1-flash-free" },
+  },
+}
