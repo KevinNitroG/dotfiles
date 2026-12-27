@@ -127,6 +127,7 @@ pkgs:
         - doggo
         - rclone
         # - dog
+        - grpcurl-bin
 
         # AI / agents
         - agent-browser-bin
