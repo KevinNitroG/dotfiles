@@ -15,7 +15,7 @@
       // "model": "opencode/mimo-v2.6-flash-free"
     },
     "general": {
-      "model": "opencode-go/glm-5.3-flash",
+      "model": "opencode-go/deepseek-v4.1-flash",
       // "model": "opencode-go/deepseek-v4.1-flash",
       // "model": "openai/gpt-6.1-terra",
       // "model": "opencode/deepseek-v4.1-flash-free",
@@ -28,10 +28,10 @@
       // "model": "opencode/deepseek-v4.1-flash-free",
     },
     "title": {
-      "model": "opencode/deepseek-v4.1-flash-free",
+      // "model": "opencode/deepseek-v4.1-flash-free",
       // "model": "opencode/hy4-flash-free",
       // "model": "openai/gpt-5.6-luna",
-      // "model": "opencode-go/deepseek-v4.1-flash",
+      "model": "opencode-go/deepseek-v4.1-flash",
       // "model": "opencode/subq-savant-1.4-free",
     },
   },
