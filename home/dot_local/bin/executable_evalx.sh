@@ -6,54 +6,168 @@
 # __evalx_options map, used by the fzf preview subshell to look up a
 # command's body without re-running fzf.
 
-function __evalx_change_to_blink_cursor() { printf '\e[5 q'; }
-function __evalx_clean_flatpak() { flatpak uninstall --unused; }
-function __evalx_clean_pacman() { sudo pacman -Scc; }
-function __evalx_create_python_venv() { python -m venv .venv; }
+function __evalx_change_to_blink_cursor() {
+  printf '\e[5 q'
+}
+
+function __evalx_clean_flatpak() {
+  flatpak uninstall --unused
+}
+
+function __evalx_clean_pacman() {
+  sudo pacman -Scc
+}
+
+function __evalx_create_python_venv() {
+  python -m venv .venv
+}
+
 function __evalx_echo_key_press() {
   read -k -r 1
   echo
 }
+
 function __evalx_get_my_ip() {
   curl http://ifconfig.me/ip
   echo
 }
+
 function __evalx_git_clean_repo() {
   git reflog expire --expire=now --all
   git gc --prune=now --aggressive
 }
-function __evalx_git_fetch_prune() { git fetch --prune; }
-function __evalx_pacman_log() { bat /var/log/pacman.log; }
-function __evalx_restart_kanata_service() { systemctl --user restart kanata.service; }
-function __evalx_source_hyde_completion() { source Hyde.zsh; }
-function __evalx_source_chezmoi_completion() { source <(chezmoi completion zsh); }
-function __evalx_source_docker_completion() { source <(docker completion zsh); }
-function __evalx_source_just_completion() { source <(just --completions zsh); }
-function __evalx_source_k3s_completion() { source <(k3s completion zsh); }
-function __evalx_source_kubectl_completion() { source <(kubectl completion zsh); }
-function __evalx_source_mc_completion() { complete -o nospace -C mc mc; }
-function __evalx_source_npm_completion() { source <(npm completion); }
-function __evalx_source_python_venv() { source .venv/bin/activate; }
-function __evalx_source_railway_completion() { source <(railway completion zsh); }
-function __evalx_source_rc_completion() { source <(rc completions zsh); }
-function __evalx_source_warp_cli_completion() { source <(warp-cli generate-completions zsh); }
-function __evalx_start_docker_desktop_service() { systemctl --user start docker-desktop; }
-function __evalx_start_docker_service() { sudo systemctl start docker.service docker.socket; }
-function __evalx_start_k3s_agent_service() { sudo systemctl start k3s-agent.service; }
-function __evalx_start_k3s_service() { sudo systemctl start k3s.service; }
-function __evalx_start_libvirtd_service() { sudo systemctl start libvirtd.service; }
-function __evalx_start_mysql_service() { sudo systemctl start mysqld.service; }
-function __evalx_start_ssh_agent() { eval "$(ssh-agent -s)"; }
-function __evalx_start_sshd_service() { sudo systemctl start sshd.service; }
-function __evalx_start_tailscale_service() { sudo systemctl start tailscaled.service; }
-function __evalx_stop_docker_desktop_service() { systemctl --user stop docker-desktop; }
-function __evalx_stop_docker_service() { sudo systemctl stop docker.service docker.socket; }
-function __evalx_stop_k3s_agent_service() { sudo systemctl stop k3s-agent.service; }
-function __evalx_stop_k3s_service() { sudo systemctl stop k3s.service; }
-function __evalx_stop_libvirtd_service() { sudo systemctl stop libvirtd.service; }
-function __evalx_stop_mysql_service() { sudo systemctl stop mysqld.service; }
-function __evalx_stop_sshd_service() { sudo systemctl stop sshd.service; }
-function __evalx_stop_tailscale_service() { sudo systemctl stop tailscaled.service; }
+
+function __evalx_git_fetch_prune() {
+  git fetch --prune
+}
+
+function __evalx_pacman_log() {
+  bat /var/log/pacman.log
+}
+
+function __evalx_restart_kanata_service() {
+  systemctl --user restart kanata.service
+}
+
+function __evalx_source_hyde_completion() {
+  source Hyde.zsh
+}
+
+function __evalx_source_chezmoi_completion() {
+  source <(chezmoi completion zsh)
+}
+
+function __evalx_source_docker_completion() {
+  source <(docker completion zsh)
+}
+
+function __evalx_source_just_completion() {
+  source <(just --completions zsh)
+}
+
+function __evalx_source_k3s_completion() {
+  source <(k3s completion zsh)
+}
+
+function __evalx_source_kubectl_completion() {
+  source <(kubectl completion zsh)
+}
+
+function __evalx_source_mc_completion() {
+  complete -o nospace -C mc mc
+}
+
+function __evalx_source_npm_completion() {
+  source <(npm completion)
+}
+
+function __evalx_source_python_venv() {
+  source .venv/bin/activate
+}
+
+function __evalx_source_railway_completion() {
+  source <(railway completion zsh)
+}
+
+function __evalx_source_rc_completion() {
+  source <(rc completions zsh)
+}
+
+function __evalx_source_warp_cli_completion() {
+  source <(warp-cli generate-completions zsh)
+}
+
+function __evalx_start_docker_desktop_service() {
+  systemctl --user start docker-desktop
+}
+
+function __evalx_start_docker_service() {
+  sudo systemctl start docker.service docker.socket
+}
+
+function __evalx_start_k3s_agent_service() {
+  sudo systemctl start k3s-agent.service
+}
+
+function __evalx_start_k3s_service() {
+  sudo systemctl start k3s.service
+}
+
+function __evalx_start_libvirtd_service() {
+  sudo systemctl start libvirtd.service
+}
+
+function __evalx_start_mysql_service() {
+  sudo systemctl start mysqld.service
+}
+
+function __evalx_start_ssh_agent() {
+  eval "$(ssh-agent -s)"
+}
+
+function __evalx_start_sshd_service() {
+  sudo systemctl start sshd.service
+}
+
+function __evalx_start_tailscale_service() {
+  sudo systemctl start tailscaled.service
+}
+
+function __evalx_stop_docker_desktop_service() {
+  systemctl --user stop docker-desktop
+}
+
+function __evalx_stop_docker_service() {
+  sudo systemctl stop docker.service docker.socket
+}
+
+function __evalx_stop_k3s_agent_service() {
+  sudo systemctl stop k3s-agent.service
+}
+
+function __evalx_stop_k3s_service() {
+  sudo systemctl stop k3s.service
+}
+
+function __evalx_stop_libvirtd_service() {
+  sudo systemctl stop libvirtd.service
+}
+
+function __evalx_stop_mysql_service() {
+  sudo systemctl stop mysqld.service
+}
+
+function __evalx_stop_sshd_service() {
+  sudo systemctl stop sshd.service
+}
+
+function __evalx_stop_tailscale_service() {
+  sudo systemctl stop tailscaled.service
+}
+
+function __evalx_patch_spotify() {
+  bash <(curl -sSL https://spotx-official.github.io/run.sh)
+}
 
 typeset -gA __evalx_options=(
   'change to blink cursor'        __evalx_change_to_blink_cursor
@@ -95,6 +209,7 @@ typeset -gA __evalx_options=(
   'stop mysql service'            __evalx_stop_mysql_service
   'stop sshd service'             __evalx_stop_sshd_service
   'stop tailscale service'        __evalx_stop_tailscale_service
+  'patch spotify'                 __evalx_patch_spotify
 )
 
 function __evalx_run() {
