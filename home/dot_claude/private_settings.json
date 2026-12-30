@@ -14,7 +14,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"{{ .chezmoi.homeDir }}/.claude/notify.mjs\" stop",
+            "command": "node \"$HOME/.claude/notify.mjs\" stop",
             "async": true
           }
         ]
@@ -25,7 +25,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"{{ .chezmoi.homeDir }}/.claude/notify.mjs\" notification",
+            "command": "node \"$HOME/.claude/notify.mjs\" notification",
             "async": true
           }
         ]
@@ -36,7 +36,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"{{ .chezmoi.homeDir }}/.claude/notify.mjs\" permission",
+            "command": "node \"$HOME/.claude/notify.mjs\" permission",
             "async": true
           }
         ]
@@ -56,15 +56,15 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "node \"{{ .chezmoi.homeDir }}/.claude/statusline-command.mjs\""
+    "command": "node \"$HOME/.claude/statusline-command.mjs\""
   },
   "enabledPlugins": {
-    "gopls-lsp@claude-plugins-official": false,
-    "typescript-lsp@claude-plugins-official": false,
-    "claude-code-wakatime@wakatime": false,
-    "pyright-lsp@claude-plugins-official": false,
-    "lua-lsp@claude-plugins-official": false,
-    "jdtls-lsp@claude-plugins-official": false,
+    "gopls-lsp@claude-plugins-official": true,
+    "typescript-lsp@claude-plugins-official": true,
+    "claude-code-wakatime@wakatime": true,
+    "pyright-lsp@claude-plugins-official": true,
+    "lua-lsp@claude-plugins-official": true,
+    "jdtls-lsp@claude-plugins-official": true,
     "catppuccin@claude-themes": true,
     "cc-plugin-telemetry@builtin": false
   },
