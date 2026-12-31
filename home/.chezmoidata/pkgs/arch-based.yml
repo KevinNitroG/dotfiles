@@ -138,6 +138,11 @@ pkgs:
         - opencode
         - rtk-bin # aur
 
+        # Apple / iOS
+        - ifuse
+        - libimobiledevice
+        - usbmuxd
+
         # Misc runtime deps
         - bc
         - fuse3 # For rclone mount --daemon
